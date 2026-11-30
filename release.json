@@ -1,25 +1,25 @@
 {
-  "version": "0.9.18",
-  "date": "2026-11-28T06:09:41.627Z",
-  "filesBase": "https://github.com/Pirlin/tedicare/releases/download/v0.9.18/",
+  "version": "0.9.19",
+  "date": "2026-11-30T10:58:38.507Z",
+  "filesBase": "https://github.com/Pirlin/tedicare/releases/download/v0.9.19/",
   "files": [
     {
       "id": "windows-x64",
-      "name": "Tedicare-Setup-0.9.18.exe",
-      "size": 135840277,
-      "sha256": "adbcca603444b7fac7549907413baa27fe75b73bc54d7c8c00a7845437bf26ec"
+      "name": "Tedicare-Setup-0.9.19.exe",
+      "size": 135841470,
+      "sha256": "3e79b8fefb8c9ddaa3ca935d9b334b7b127e03dd6bd39f70a46b638e967312e8"
     },
     {
       "id": "mac-arm64",
-      "name": "Tedicare-0.9.18-mac-arm64.dmg",
-      "size": 153539805,
-      "sha256": "3cc7706012f3cd65661482128cb07bb1389653ada6a0954ea8a0ae04f3e48239"
+      "name": "Tedicare-0.9.19-mac-arm64.dmg",
+      "size": 153538523,
+      "sha256": "e681b7459b07055dce26de9ff271115e50b48ff86a5e974c799f25ae7b00c0ac"
     },
     {
       "id": "mac-x64",
-      "name": "Tedicare-0.9.18-mac-x64.dmg",
-      "size": 159745103,
-      "sha256": "beabc6fe233f95ed147da9f554cc441ef1080bbee029a0328c29a8285f796d80"
+      "name": "Tedicare-0.9.19-mac-x64.dmg",
+      "size": 159747578,
+      "sha256": "a56accf572cd784e2e226312c503ab76e402a0f2410d6804000b0e4cbf9a6996"
     }
   ]
 }
